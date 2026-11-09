@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">Menus Android</string>
+
+    <!-- Pantalla de inicio -->
+    <string name="titulo_inicio">Práctica de menús</string>
+    <string name="btn_hoja1">Hoja 1 - Menú de opciones</string>
+    <string name="btn_hoja2">Hoja 2 - Grupos y activables</string>
+    <string name="btn_hoja3">Hoja 3 - Menú contextual</string>
+    <string name="btn_hoja4">Hoja 4 - Modo de acción</string>
+    <string name="btn_hoja5">Hoja 5 - Menú emergente</string>
+
+    <!-- Títulos de las hojas -->
+    <string name="titulo_hoja1">Hoja 1 - Menú de opciones</string>
+    <string name="titulo_hoja2">Hoja 2 - Grupos y activables</string>
+    <string name="titulo_hoja3">Hoja 3 - Menú contextual</string>
+    <string name="titulo_hoja4">Hoja 4 - Modo de acción</string>
+    <string name="titulo_hoja5">Hoja 5 - Menú emergente</string>
+
+    <!-- Textos comunes -->
+    <string name="texto_inicial">Aquí va a aparecer la opción que elijas</string>
+    <string name="elegiste">Elegiste: %1$s</string>
+    <string name="instruccion_lista">Deja presionado un elemento de la lista</string>
+
+    <!-- Hoja 1: menú de opciones -->
+    <string name="h1_buscar">Buscar</string>
+    <string name="h1_compartir">Compartir</string>
+    <string name="h1_ajustes">Ajustes</string>
+
+    <!-- Hoja 2: grupos y activables -->
+    <string name="h2_orden_nombre">Ordenar por nombre</string>
+    <string name="h2_orden_fecha">Ordenar por fecha</string>
+    <string name="h2_orden_tamano">Ordenar por tamaño</string>
+    <string name="h2_mostrar_fotos">Mostrar fotos</string>
+    <string name="h2_orden_elegido">Orden elegido: %1$s</string>
+    <string name="h2_fotos_activadas">Mostrar fotos: activado</string>
+    <string name="h2_fotos_desactivadas">Mostrar fotos: desactivado</string>
+
+    <!-- Hoja 3: menú contextual flotante -->
+    <string name="h3_editar">Editar</string>
+    <string name="h3_copiar">Copiar</string>
+    <string name="h3_eliminar">Eliminar</string>
+    <string name="h3_accion_sobre">Elegiste: %1$s sobre %2$s</string>
+
+    <!-- Hoja 4: modo de acción contextual -->
+    <string name="h4_compartir">Compartir</string>
+    <string name="h4_editar">Editar</string>
+    <string name="h4_eliminar">Eliminar</string>
+    <string name="h4_accion_sobre">Elegiste: %1$s sobre %2$s</string>
+
+    <!-- Hoja 5: menú emergente -->
+    <string name="h5_abrir_menu">Abrir menú</string>
+    <string name="h5_opcion_uno">Opción uno</string>
+    <string name="h5_opcion_dos">Opción dos</string>
+    <string name="h5_opcion_tres">Opción tres</string>
+
+    <!-- Elementos de las listas (hojas 3 y 4) -->
+    <string-array name="elementos">
+        <item>Elemento 1</item>
+        <item>Elemento 2</item>
+        <item>Elemento 3</item>
+        <item>Elemento 4</item>
+        <item>Elemento 5</item>
+        <item>Elemento 6</item>
+    </string-array>
+</resources>

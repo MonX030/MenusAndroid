@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/h4_compartir"
+        android:icon="@drawable/ic_compartir"
+        android:title="@string/h4_compartir"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/h4_editar"
+        android:icon="@drawable/ic_editar"
+        android:title="@string/h4_editar"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/h4_eliminar"
+        android:icon="@drawable/ic_eliminar"
+        android:title="@string/h4_eliminar"
+        app:showAsAction="always" />
+
+</menu>

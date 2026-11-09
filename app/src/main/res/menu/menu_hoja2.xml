@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Grupo: solo una opción marcada a la vez -->
+    <group
+        android:id="@+id/h2_grupo_orden"
+        android:checkableBehavior="single">
+        <item
+            android:id="@+id/h2_orden_nombre"
+            android:checked="true"
+            android:title="@string/h2_orden_nombre"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/h2_orden_fecha"
+            android:title="@string/h2_orden_fecha"
+            app:showAsAction="never" />
+        <item
+            android:id="@+id/h2_orden_tamano"
+            android:title="@string/h2_orden_tamano"
+            app:showAsAction="never" />
+    </group>
+
+    <!-- Opción activable independiente (casilla) -->
+    <item
+        android:id="@+id/h2_mostrar_fotos"
+        android:checkable="true"
+        android:checked="true"
+        android:title="@string/h2_mostrar_fotos"
+        app:showAsAction="never" />
+
+</menu>

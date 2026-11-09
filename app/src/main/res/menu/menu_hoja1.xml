@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Visible como icono en la barra -->
+    <item
+        android:id="@+id/h1_buscar"
+        android:icon="@drawable/ic_buscar"
+        android:title="@string/h1_buscar"
+        app:showAsAction="ifRoom" />
+
+    <!-- Escondidas en los tres puntos -->
+    <item
+        android:id="@+id/h1_compartir"
+        android:title="@string/h1_compartir"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/h1_ajustes"
+        android:title="@string/h1_ajustes"
+        app:showAsAction="never" />
+
+</menu>
